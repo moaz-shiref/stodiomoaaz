@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مركز الميكانيك لصيانة السيارات | فحص كمبيوتر وخدمات طرق</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../shared/site-base.css" />
+  <style>:root { --brand: #b45309; --brand-dark: #92400e; --brand-soft: #fffbeb; --hero-bg: #1f1407; }</style>
+</head>
+<body>
+  <div class="moaz-demo-bar">
+    <div class="container moaz-demo-bar-inner">
+      <span>معاينة حية لمشروع #11 من <strong>Moaz Studio</strong></span>
+      <div class="moaz-demo-links">
+        <a href="../index.html" class="moaz-demo-back">← العودة لبوابة Moaz Studio</a>
+        <a href="https://wa.me/201554451059?text=مرحباً%20معاذ،%20أريد%20موقعاً%20مشابهاً%20لمركز%20صيانة%20السيارات" target="_blank" rel="noopener noreferrer" class="moaz-demo-wa">اطلب هذا التصميم: 01554451059</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-nav-header">
+    <div class="container site-nav-inner">
+      <a href="#" class="site-logo"><span class="site-logo-badge">م</span> مركز الميكانيك</a>
+      <nav class="site-nav-links">
+        <a href="#services">خدمات الصيانة</a>
+        <a href="#rescue">إنقاذ الطرق وحجز موعد</a>
+      </nav>
+      <a href="#rescue" class="btn btn-brand btn-sm">طلب إنقاذ / صيانة</a>
+    </div>
+  </header>
+
+  <section class="site-hero">
+    <div class="container hero-layout">
+      <div>
+        <span class="hero-badge">فحص كمبيوتر معتمد — قطع غيار أصلية — ونش إنقاذ 24 ساعة</span>
+        <h1>صيانة دقيقة لسيارتك تحفظ كفاءة المحرك وتضمن سلامتك على الطريق</h1>
+        <p>باقات صيانة دورية شاملة، كشف أعطال الكهرباء والتكييف، وخدمة إنقاذ سريعة على الطرق السريعة وداخل المدينة.</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-brand">باقات الصيانة</a>
+          <a href="#rescue" class="btn btn-outline">حجز موعد أو ونش طوارئ</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <h3>جاهزية المركز</h3>
+        <div class="stats-grid">
+          <div class="stat-box"><strong>24/7</strong><span>خدمة إنقاذ طرق</span></div>
+          <div class="stat-box"><strong>6 شهور</strong><span>ضمان على الصيانة</span></div>
+          <div class="stat-box"><strong>30 دقيقة</strong><span>تغيير زيوت وفلاتر</span></div>
+          <div class="stat-box"><strong>100%</strong><span>أجهزة كشف حديثة</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">الخدمات والباقات</span>
+        <h2>صيانة شاملة لجميع الموديلات</h2>
+      </div>
+      <div class="filter-bar" id="autoFilters"></div>
+      <div class="grid-3" id="autoGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="rescue">
+    <div class="container grid-2">
+      <div>
+        <span class="kicker">حجز صيانة أو طوارئ</span>
+        <h2>احجز دورك في المركز أو اطلب ونش إنقاذ فوراً</h2>
+        <p>اختر نوع الخدمة وموديل السيارة وسيتحرك الفريق أو يؤكد موعدك في الحال.</p>
+      </div>
+      <div class="interactive-box">
+        <form class="form-grid" id="autoForm">
+          <div class="form-field"><label>الاسم</label><input name="الاسم" required placeholder="مثال: خالد مصطفى" /></div>
+          <div class="form-field"><label>نوع وموديل السيارة</label><input name="السيارة" required placeholder="مثال: هيونداي النترا 2021" /></div>
+          <div class="form-field">
+            <label>الخدمة المطلوبة</label>
+            <select name="الخدمة">
+              <option>صيانة دورية (زيوت وفلاتر)</option>
+              <option>فحص كمبيوتر وكشف أعطال</option>
+              <option>شحن وصيانة تكييف</option>
+              <option>طوارئ: طلب ونش إنقاذ فوري</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-brand btn-full">إرسال الطلب عبر واتساب</button>
+          <p class="status-msg" id="autoStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <span>مركز الميكانيك للصيانة — معاينة حية من Moaz Studio</span>
+      <span>لطلب موقع مشابه لمركزك: 01554451059</span>
+    </div>
+  </footer>
+
+  <script src="../shared/site-engine.js"></script>
+  <script>
+    const autoItems = [
+      { category: "صيانة دورية", title: "باقة صيانة الـ 10,000 كم", desc: "زيت تخليقي 5W30 + فلتر زيت + فحص شامل للفرامل والبطارية.", price: "1,950 ج.م" },
+      { category: "فحص وتشخيص", title: "كشف كمبيوتر وفحص قبل الشراء", desc: "تقرير فني كامل عن حالة الموتور والفتيس والكهرباء.", price: "600 ج.م" },
+      { category: "تكييف وكهرباء", title: "شحن فريون وتنظيف دورة التكييف", desc: "فريون أمريكي أصلي مع فحص التسريبات.", price: "850 ج.م" },
+      { category: "خدمات طرق", title: "ونش إنقاذ سريع داخل المدينة", desc: "وصول خلال 25-40 دقيقة لنقل السيارة بأمان.", price: "يبدأ من 550 ج.م" },
+      { category: "عفشة وفرامل", title: "ترصيص وضبط زوايا بالليزر", desc: "ثبات أعلى على السرعات وإطالة عمر الإطارات.", price: "450 ج.م" },
+      { category: "خدمات طرق", title: "تغيير بطارية وشحن فوري بالموقع", desc: "فني متنقل يصلك بمكان توقف السيارة.", price: "350 ج.م + البطارية" }
+    ];
+    initCatalog({ items: autoItems, gridId: "autoGrid", filterId: "autoFilters", onActionLabel: "احجز الخدمة الآن" });
+    initLeadForm("autoForm", "autoStatus", "مركز الميكانيك للصيانة");
+  </script>
+</body>
+</html>
